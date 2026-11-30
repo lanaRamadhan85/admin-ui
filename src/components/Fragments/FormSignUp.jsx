@@ -4,10 +4,14 @@ import Button from "../Elements/Button";
 import { Link } from "react-router-dom";
 
 function FormSignUp() {
+  const handleSignUp = (e) => {
+    e.preventDefault();
+  };
+
   return (
     <>
       <div className="mt-8">
-        <form action="">
+        <form onSubmit={handleSignUp}>
           <div className="mb-6">
             <LabeledInput
               label="Name"

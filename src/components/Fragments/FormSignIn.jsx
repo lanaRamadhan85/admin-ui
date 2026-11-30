@@ -5,11 +5,15 @@ import Button from "../Elements/Button";
 import { Link } from "react-router-dom";
 
 function FormSignIn() {
+  const handleLogin = (e) => {
+    e.preventDefault();
+  };
+
   return (
     <>
       {/* form start */}
       <div className="mt-16">
-        <form action="">
+        <form onSubmit={handleLogin}>
           <div className="mb-6">
             <LabeledInput
               label="Email Address"
